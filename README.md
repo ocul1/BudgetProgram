@@ -1,0 +1,1 @@
+Hello, this program allow people to make a budget using the 50/30/20 rule
