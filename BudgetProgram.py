@@ -2,19 +2,19 @@ print("Budgeting Program by ocul1")
 print()
 
 def percentage1():
-    percentage1 = int(input("Percent of income to 'Needs': "))
+    percentage1 = float(input("Percent of income to 'Needs': "))
     return percentage1
 
 def percentage2():
-    percentage2 = int(input("Percent of income to 'Wants': "))
+    percentage2 = float(input("Percent of income to 'Wants': "))
     return percentage2
 
 def percentage3():
-    percentage3 = int(input("Percent of income to 'Savings': "))
+    percentage3 = float(input("Percent of income to 'Savings': "))
     return percentage3
 
 def info_gathering():
-    total_income = int(input("What is your income (in dollars): "))
+    total_income = float(input("What is your income (in dollars): "))
     print(f"${total_income}")
     return total_income
 
